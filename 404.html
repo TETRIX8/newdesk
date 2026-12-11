@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ru" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="dark light">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#0b0e0c">
+  <title>404 — Страница не найдена · Campus Desk</title>
+  <link rel="icon" href="/newdesk/assets/hd-favicon.svg?v=1" type="image/svg+xml">
+  <link rel="stylesheet" href="/newdesk/desk.css?v=6">
+  <style>
+    :root { color-scheme: dark; }
+    * { box-sizing: border-box; }
+    html { min-height: 100%; background: #0b0e0c; }
+    body {
+      min-height: 100vh; margin: 0; padding: clamp(20px, 5vw, 64px);
+      display: grid; place-items: center; overflow-x: hidden;
+      color: #f3f5f2; font-family: "Golos Text", "Montserrat", system-ui, sans-serif;
+      background:
+        radial-gradient(ellipse at 18% 10%, rgba(157, 120, 60, .19), transparent 36rem),
+        radial-gradient(ellipse at 82% 82%, rgba(35, 118, 83, .24), transparent 38rem),
+        #0b0e0c;
+    }
+    a { color: inherit; }
+    .nf-shell { width: min(100%, 880px); position: relative; isolation: isolate; }
+    .nf-shell::before {
+      content: ""; position: absolute; z-index: -1; width: 72%; aspect-ratio: 1;
+      left: 14%; top: 8%; border-radius: 50%; pointer-events: none;
+      background: conic-gradient(from 220deg, rgba(111, 208, 159, .08), rgba(230, 190, 117, .1), rgba(111, 208, 159, .08));
+      filter: blur(80px); opacity: .7;
+    }
+    .nf-brand { display: flex; align-items: center; gap: 11px; width: fit-content; margin: 0 auto 24px; text-decoration: none; font-weight: 700; letter-spacing: -.02em; }
+    .nf-brand img { width: 38px; height: 38px; object-fit: contain; }
+    .nf-brand-copy { display: block; }
+    .nf-brand-caption { display: block; margin-top: 2px; color: #9ea79f; font-size: 12px; font-weight: 450; letter-spacing: 0; }
+    .nf-card {
+      position: relative; overflow: hidden; padding: clamp(30px, 7vw, 72px);
+      border: 1px solid rgba(255,255,255,.11); border-radius: 30px;
+      background: linear-gradient(145deg, rgba(25,30,26,.94), rgba(15,19,16,.9));
+      box-shadow: 0 28px 100px rgba(0,0,0,.38), inset 0 1px rgba(255,255,255,.06);
+      text-align: center;
+    }
+    .nf-card::after { content: ""; position: absolute; width: 220px; height: 220px; right: -130px; top: -140px; border: 1px solid rgba(177,220,188,.13); border-radius: 50%; box-shadow: 0 0 0 24px rgba(177,220,188,.025), 0 0 0 52px rgba(177,220,188,.018); pointer-events: none; }
+    .nf-kicker { display: inline-flex; align-items: center; gap: 9px; color: #b8c4b9; font-size: 12px; letter-spacing: .13em; text-transform: uppercase; }
+    .nf-kicker::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: #91d9a9; box-shadow: 0 0 16px rgba(145,217,169,.8); }
+    .nf-number { margin: 19px 0 4px; font-size: clamp(92px, 23vw, 190px); line-height: .88; letter-spacing: -.09em; font-weight: 800; color: transparent; background: linear-gradient(120deg, #f6ead0 8%, #a7ddb8 55%, #74b7d0 100%); background-clip: text; -webkit-background-clip: text; }
+    h1 { margin: 27px 0 10px; font-size: clamp(25px, 5vw, 39px); line-height: 1.1; letter-spacing: -.045em; }
+    .nf-copy { max-width: 510px; margin: 0 auto; color: #abb4ac; font-size: clamp(15px, 2vw, 17px); line-height: 1.7; }
+    .nf-actions { display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
+    .nf-btn { min-height: 48px; display: inline-flex; align-items: center; justify-content: center; gap: 9px; padding: 0 19px; border: 1px solid rgba(255,255,255,.14); border-radius: 14px; color: #eef3ed; background: rgba(255,255,255,.045); text-decoration: none; font: inherit; font-weight: 650; transition: transform .18s ease, border-color .18s ease, background .18s ease; }
+    .nf-btn:hover { transform: translateY(-2px); border-color: rgba(185,226,195,.38); background: rgba(255,255,255,.08); }
+    .nf-btn:focus-visible { outline: 3px solid #a7ddb8; outline-offset: 4px; }
+    .nf-btn-primary { border-color: transparent; color: #112019; background: linear-gradient(135deg, #d9e9c7, #9bd8ad); box-shadow: 0 8px 26px rgba(104,181,129,.15); }
+    .nf-btn-primary:hover { border-color: transparent; background: linear-gradient(135deg, #e6f1da, #a8e3b8); }
+    .nf-footer { margin: 19px 0 0; color: #78827a; font-size: 12px; text-align: center; }
+    @media (max-width: 520px) { body { padding: 18px; } .nf-card { border-radius: 23px; } .nf-actions { display: grid; } .nf-btn { width: 100%; } }
+    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; } }
+  </style>
+</head>
+<body>
+  <main class="nf-shell" aria-labelledby="nf-title">
+    <a class="nf-brand" href="/newdesk/" aria-label="Campus Desk — на главную">
+      <img src="/newdesk/assets/hd.svg?v=1" alt="">
+      <span class="nf-brand-copy">Campus Desk<span class="nf-brand-caption">Служба кампуса</span></span>
+    </a>
+    <section class="nf-card">
+      <div class="nf-kicker">Потерялись на кампусе?</div>
+      <div class="nf-number" aria-hidden="true">404</div>
+      <h1 id="nf-title">Эта страница не найдена</h1>
+      <p class="nf-copy">Возможно, ссылка устарела или в адресе опечатка. Вернитесь на главную и продолжайте работу с заявками.</p>
+      <nav class="nf-actions" aria-label="Дальнейшие действия">
+        <a class="nf-btn nf-btn-primary" href="/newdesk/">На главную</a>
+        <a class="nf-btn" href="/newdesk/#/login">Войти в Campus Desk</a>
+      </nav>
+    </section>
+    <p class="nf-footer">Campus Desk · Help-desk службы кампуса</p>
+  </main>
+</body>
+</html>
